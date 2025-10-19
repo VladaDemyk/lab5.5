@@ -42,7 +42,7 @@ int main() {
     cout << "Максимальна глибина рекурсiї: " << depth_bin << endl << endl;
 
     int depth_oct = 0;
-    cout << "--- Вiсiмкове представлення (" << number << ") ---" << endl;
+    cout << "--- Вiсiмкове представлення (" << number << ") ---" << endl; // supra
     cout << "Результат: ";
     convert(number, 8, 1, depth_oct);
     cout << endl;
